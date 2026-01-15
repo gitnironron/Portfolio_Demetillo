@@ -1,0 +1,364 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(207, 56, 29);
+}
+
+a:hover{
+    background-color: #ffffff;   
+    color: #000000;           
+    transform: scale(1.1);  
+    border-radius: 6px;
+}
+
+a:active {
+    transform: scale(1.3);
+    opacity: 0;
+}
+
+.e{
+    color: rgb(23, 23, 23);
+    font-size: large;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    cursor: pointer;
+    transition: transform 0.3s ease, opacity 0.5s ease;
+}
+
+.Home{
+    width: auto;
+    min-height: 100px;
+    background-color: rgb(207, 56, 29);
+}
+
+/* .Header{
+    width: auto;
+    height: 75px;
+    background-color: rgb(209, 88, 88);
+    border: 2px solid red;
+    align-items: center;
+    background-color: white;
+
+    display: flex;
+    gap: 20px;
+    justify-content: flex-end;
+} */
+
+#nameTitle {
+    position: relative;   /* para ma‑anchor ang overlay */
+    display: inline-block;
+    overflow: hidden;     /* para dili molapas ang overlay */
+}
+
+/* overlay layer */
+#nameTitle::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -100%; /* sugod sa gawas right */
+    width: 100%;
+    height: 100%;
+    background: rgba(255,255,255,0.2); /* transparent overlay */
+    transition: right 0.8s ease;
+}
+
+/* hover effect: mo-slide pa-left */
+#nameTitle:hover::before {
+    right: 0; /* mo‑cover gikan sa right padulong sa center */
+}
+
+/* zoom effect on click */
+#nameTitle.zoom {
+    transform: scale(1.2);
+    transition: transform 0.5s ease;
+}
+
+
+
+.Header {
+    width: auto;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    padding: 0 20px; 
+}
+
+.Logo {
+    padding-left: 100px;
+    font-size: 3rem;   /* gi-dakoan gikan sa 2rem → 3rem */
+    color: white;     
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.Logo:hover {
+    transform: scale(1.3); /* mas dako pa gamay kaysa 1.2 */
+    color: #000000;       
+}
+
+
+.Box1 {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+
+.Box1{
+    width: 500px;
+    /* border: 1px solid green; */
+    min-height: 50px;
+    align-items: center;
+
+    display: flex;
+    gap: 5px;
+    justify-content: space-evenly;
+}
+
+.txt_img{
+    width: auto;
+    min-height: 600px;
+    display: flex;
+}
+
+.TextBox{
+    width: 640px;
+    min-height: 600px;
+    /* padding-top: 100px; */
+    padding-left: 100px;
+    display: flex;
+    justify-content: center;
+    padding-top: 170px;
+}
+
+.hh{
+    text-align: left;
+    padding-bottom: 6px;
+    font-size: 1.5rem;
+    font-family: "Roboto Mono", monospace !important;
+    text-transform: none !important;
+    font-weight: 400 !important;
+
+    color: rgb(23, 23, 23);
+}
+
+/* .imagebox{
+    width: 640px;
+    min-height: 600px;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+ */
+
+ .imagebox {
+  width: 640px;
+  min-height: 600px;
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.imagebox:hover {
+  transform: scale(1.05); 
+  border-radius: 200%;       
+}
+
+.txtbox{
+    width: 450px;
+    height: 150px;
+    text-align: left;
+    color: rgb(239, 239, 239);
+    padding-top: 20px;
+    font-size: 1rem;
+    font-family: "Roboto Mono", monospace !important;
+    text-transform: none !important;
+    font-weight: 400 !important;
+}
+
+.web{
+    text-align: left;
+    padding-top: 6px;
+    font-size: 1.5rem;
+    font-family: "Roboto Mono", monospace !important;
+    text-transform: none !important;
+    font-weight: 300 !important;
+
+    color: rgb(23, 23, 23);
+}
+
+.pic{
+    width: auto; 
+    height: auto; 
+
+    border-radius: 50%; 
+    border: 4px solid #680f0b; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3); 
+}
+
+.Footer {
+    /* background-color: #222; */
+    color: #fff;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center; /* center horizontally */
+    align-items: center;
+}
+
+.footer-center {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* space between logo and text */
+}
+
+.footer-center i {
+    font-size: 1.8rem;
+    color: #fff;
+}
+
+.footer-center p {
+    font-size: 14px;
+    margin: 0;
+    font-family: "Roboto Mono", monospace;
+}
+
+@media (max-width: 1024px) {
+    .Header {
+        padding: 0 10px;
+    }
+
+    .Logo {
+        padding-left: 40px;
+        font-size: 2.5rem;
+    }
+
+    .Box1 {
+        gap: 10px;
+        width: auto;
+    }
+
+    .txt_img {
+        flex-direction: column; 
+        align-items: center;
+        min-height: auto;
+    }
+
+    .TextBox {
+        width: 90%;
+        padding: 40px 20px;
+        min-height: auto;
+    }
+
+    .imagebox {
+        width: 90%;
+        min-height: auto;
+        padding-top: 20px;
+    }
+
+    .hh {
+        font-size: 1.3rem;
+    }
+
+    .web {
+        font-size: 1.3rem;
+    }
+
+    .txtbox {
+        width: 100%;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .Header {
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+    }
+
+    .Logo {
+        padding-left: 0;
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .Box1 {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .txt_img {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .TextBox {
+        width: 100%;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .imagebox {
+        width: 100%;
+        padding: 10px;
+        justify-content: center;
+    }
+
+    .hh {
+        font-size: 1.2rem;
+        text-align: center;
+    }
+
+    .web {
+        font-size: 1.2rem;
+        text-align: center;
+    }
+
+    .txtbox {
+        font-size: 0.9rem;
+        text-align: center;
+        color: #333;
+    }
+
+    .pic {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .Logo {
+        font-size: 1.8rem;
+    }
+
+    .hh {
+        font-size: 1rem;
+    }
+
+    .web {
+        font-size: 1rem;
+    }
+
+    .txtbox {
+        font-size: 0.85rem;
+        padding-top: 10px;
+    }
+
+    .pic {
+        width: 150px;
+        height: 150px;
+    }
+}
+

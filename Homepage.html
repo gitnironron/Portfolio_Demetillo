@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link rel="stylesheet" href="Homepage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="Home">
+        <div class="Header">
+            <div class="Logo"> <i class="fa-brands fa-r-project"></i> </div>
+            <div class="Box1">
+                <a class="e" href="Homepage.html">Homepage</a>
+                <a class="e" href="About.html">About</a>
+                <a class="e" href="blog.html">Blog</a>
+                <a class="e" href="Skill.html">Skill</a>
+                <a class="e" href="Conract.html">Contact</a>
+            </div>
+        </div>
+    
+    <div class="txt_img">
+        <div class="TextBox">
+            <div class="txtbox">
+                <div class="hh">
+                    <h5>Hi, my name is</h5>
+                </div>
+                <h1 id="nameTitle">Ronilo P. Demetillo Jr.</h1>
+
+                <div class="web">
+                    <h5>Freelance Web Developer</h5>
+                </div>
+            </div>       
+        </div>
+        <div class="imagebox">
+            <img class="pic" src="reanme.png" alt="">
+        </div>
+    </div>
+    </div>
+
+    <footer class="Footer">
+    <div class="footer-content">
+        <div class="footer-center">
+            <i class="fa-brands fa-r-project"></i>
+            <p>© 2026 Ronilo P. Demetillo Jr. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+
+    <script> function removeBtn(el) {
+        setTimeout(() => { el.style.display = "none"; }, 500);
+    } 
+    </script>
+    <script>
+    const links = document.querySelectorAll('.Box1 a'); 
+    const nameTitle = document.getElementById('nameTitle'); 
+
+    links.forEach(link => {
+        link.addEventListener('click', () => {
+            nameTitle.classList.add('zoom');
+            setTimeout(() => {
+                nameTitle.classList.remove('zoom');
+            }, 500); 
+        });
+    });
+</script>
+
+
+</body>
+</html>

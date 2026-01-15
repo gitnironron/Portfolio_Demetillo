@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', Arial, sans-serif;
+}
+
+a:hover{    
+    background-color: #ffffff;   
+    color: #000000;           
+    transform: scale(1.1);  
+    border-radius: 6px;
+}
+
+a:active {
+    transform: scale(1.3);
+    opacity: 0;
+}
+
+.e{
+    color: rgb(23, 23, 23);
+    font-size: large;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    cursor: pointer;
+    transition: transform 0.3s ease, opacity 0.5s ease;
+}
+
+.Home{
+    width: auto;
+    min-height: 100px;
+    background-color: rgb(207, 56, 29);
+}
+
+/* .Header{
+    width: auto;
+    height: 75px;
+    /* background-color: rgb(209, 88, 88); */
+    /* border: 2px solid red; */
+    /* align-items: center; */
+    /* background-color: white; */
+
+    /* display: flex;
+    gap: 20px;
+    justify-content: flex-end;
+} */ 
+
+.Header {
+    width: 100%;
+    height: 75px;
+    background-color: rgb(207, 56, 29);
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+}
+
+
+.Box1{
+    width: 500px;
+    /* border: 1px solid green; */
+    min-height: 50px;
+    align-items: center;
+
+    display: flex;
+    gap: 5px;
+    justify-content: space-evenly;
+}
+
+.box {
+    width: 100%;
+    max-width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;  
+    justify-content: center;
+    text-align: center;
+    padding: 10px;
+}
+
+.hldimage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.hldimage img {
+    width: 120px;          
+    height: auto;          
+    margin: 10px auto;     
+    display: block;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hldimage img:hover {
+    transform: scale(1.2); 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3); 
+    cursor: pointer; 
+}
+
+
+img {
+    width: 100%;
+    height: 100px; 
+    max-height: 220px; 
+    margin: 20px;
+    object-fit: cover;
+}
+
+.he {
+    font-size: 1.3rem;
+    font-weight: 400;
+    margin-bottom: 15px;
+    color: #393406;
+}
+
+.section3 {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+    padding: 30px;
+    padding-left: 80px;
+    background-color:white;
+    border-radius: 10px;
+}
+
+.section-description {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 15px 25px;
+    background-color: #ffe3db; 
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #333;
+    line-height: 1.6;
+    text-align: center;
+    text-align: justify;
+}
+
+@media (max-width: 1024px) {
+    .section3 {
+        grid-template-columns: repeat(2, 1fr); 
+        padding: 20px;
+        padding-left: 40px;
+    }
+
+    .box {
+        max-width: 100%;
+    }
+
+    .he {
+        font-size: 1.2rem;
+    }
+
+    .section-description {
+        font-size: 0.95rem;
+        padding: 10px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .Header {
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .Box1 {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .section3 {
+        grid-template-columns: 1fr; 
+        padding: 15px;
+        padding-left: 20px;
+    }
+
+    .box {
+        max-width: 100%;
+        padding: 8px;
+    }
+
+    .he {
+        font-size: 1.1rem;
+    }
+
+    .section-description {
+        font-size: 0.9rem;
+        padding: 8px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .Header {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .Box1 {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .section3 {
+        grid-template-columns: 1fr; 
+        padding: 10px;
+    }
+
+    .box {
+        padding: 5px;
+    }
+
+    .hldimage img {
+        width: 100px; 
+    }
+
+    .he {
+        font-size: 1rem;
+    }
+
+    .section-description {
+        font-size: 0.85rem;
+        line-height: 1.4;
+        padding: 6px 10px;
+    }
+}
